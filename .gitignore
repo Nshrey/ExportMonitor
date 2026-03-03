@@ -1,0 +1,13 @@
+# Ignore config
+config.properties
+
+# Ignore logs
+*.log
+
+# Ignore build output
+/target/
+
+# Ignore Eclipse files
+.classpath
+.project
+.settings/
